@@ -8,8 +8,7 @@
 
 Me chamo Mariana Gomes(ou Mavi) e sou estudante de Licenciatura em Ciência da Computação na Universidade Federal Rural de Pernambuco(UFRPE).
 
-Estou em processo de formação como desenvolvedora fullstack, estudando JavaScript e seus frameworks no front-end e Python e NodeJS no back-end. Meu interesse é unir a base pedagógica da licenciatura com o desenvolvimento de software, criando soluções que sejam ao mesmo tempo técnicas e acessíveis.
-
+Estou em processo de formação como desenvolvedora fullstack, estudando JavaScript e seus frameworks no front-end e Python e NodeJS no back-end.
 <!--minha conta no TikTok onde tento mostrar minha evolução "[euhmavih](https://www.tiktok.com/@euhmavih)".-->
  
 #
